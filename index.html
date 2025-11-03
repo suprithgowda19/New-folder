@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive SVG Map</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    h3#name {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .map_sec {
+      background: linear-gradient(145deg, #fff1e7, #f4f4f4) !important;
+      border-radius: 20px;
+    }
+
+    .abc .svg1 {
+      width: 100%;
+      height: auto;
+    }
+
+    .abc path {
+      fill: transparent;
+      transition: fill 0.3s ease;
+      cursor: pointer;
+    }
+
+    .abc path:hover {
+      fill: rgba(208, 33, 33, 0.6);
+    }
+
+    .abc .card {
+      display: none;
+      margin: 1rem auto;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      background: #f4f4f4;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .abc .card.active {
+      display: block;
+      opacity: 1;
+    }
+
+    .abc path.active-area {
+      fill: rgba(208, 33, 33, 0.6);
+    }
+
+    .abc .card img {
+      width: 85%;
+      height: 150px;
+      object-fit: cover;
+
+    }
+
+    @media(max-width: 768px) {
+      #name {
+        position: absolute;
+        top: 1%;
+        left: 32%;
+
+      }
+
+    }
+
+
+
+    @media(min-width: 768px) {
+      #name {
+        position: absolute;
+        top: 20%;
+        left: 41%;
+      }
+
+    }
+
+    .abc {
+      background: linear-gradient(145deg, #fff1e7, #f4f4f4);
+    }
+
+    .map_sec {
+      background: linear-gradient(145deg, #fff1e7, #f4f4f4);
+    }
+
+    .text {
+      font-size: 13px;
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="abc container-fluid py-4 ">
+    <div class="row align-items-center">
+      <!-- SVG COLUMN -->
+      <h5 class="text-center" style="font-size: 38px;font-weight: 600;">What the center will Include</h5>
+      <p class="text-center">Please Click on the Building to Know more the Facility</p>
+      <div class="col-md-6 text-center position-relative">
+        <h3 style=" color: #c74342;" id="name">Innovation & Incubation Labs</h3>
+        <svg xmlns="http://www.w3.org/2000/svg" class="svg1" viewBox="0 0 900 557" fill="none">
+          <defs>
+            <pattern id="bgPattern" patternUnits="userSpaceOnUse" width="900" height="557">
+              <image href="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/sup22.png" width="900"
+                height="557" preserveAspectRatio="xMidYMid meet" />
+            </pattern>
+          </defs>
+
+          <rect width="900" height="557" fill="url(#bgPattern)" />
+
+          <path id="convention"
+            d="M637 180.5L654 171H668.5L679 180.5L683.5 188.5L690.5 202.5L695 232.5L697.5 255V277V302.5L696.5 347.5V368.5L654.5 360L640 357.5L624 360L606 364L588 371.5L562 385.5L536.5 405L509.5 412L476 366.5L457.5 346L441 325L425 310L412.5 298.5L401 290.5L393 287.5L425 288.5L467.5 287.5L503 277L533.5 273.5L560 259.5L583 239.5L637 180.5Z"
+            fill="transparent" />
+          <path id="history"
+            d="M422 374L425.5 378L427 383L428.5 391V404.5L428 418L425.5 424.5L422 430L417.5 433.5L404 437L402.5 442L406 443.5L398.5 448L373.5 450.5H359.5H345.5L308 448.5L282 442.5L269 438.5L257.5 433.5L248 426L240 418L233 409L226 393V352L231.5 357.25L237 362L242.5 365.25L248 368L269 374L291.5 379L305.5 380.5L324 382H340.5L367 381.5L389 380L406 378L422 374Z"
+            fill="transparent" />
+          <path id="culture"
+            d="M280.5 289L286.5 286L304 281L313.5 279H325.5L338.5 280.5L348.5 283.5L359.5 288.5L370 294L380.5 300.5L388.5 305.5L396 313L401 318L409 326.5L414.5 328L419.5 332V338.5L427 349.5L431 354.5L435.5 358V359.871L431 362.5L427 363.5L418 365L410 366L401 367.5L388.5 369L371 370.5H333.5H318L301 369L290 367.5L278 365.5L268.5 364L260.5 362L252 359L242.5 355L235 351L230 347L227 344.5L224.5 341.5L222.5 339L222 338V336L230 329H224.5L218 318.5V308.5L224.5 304L231 301.5V298L252 290L263.5 286.5L271 285L277 286.5L280.5 289Z"
+            fill="transparent" />
+          <path id="guest"
+            d="M173 338L176 426L87.5 372V363L82 359.5L80 357L79 354.5L80 352L83.5 349L89 347.5L93.5 346.5H98L96 302L140 324H144.5L173 338Z"
+            fill="transparent" />
+          <path id="science" d="M157 163L187 158V165L223 158L226 307L212.5 315L164 324.5L157 163Z" fill="transparent" />
+          <path id="new1" opacity="0.85"
+            d="M313 127V200.5V246L228 267.5L226 164.25V156.5H209.5L187 147L235 140L313 127Z" fill="transparent" />
+
+          <path id="new2" opacity="0.85" d="M125 158.5L151 168L154.5 287.5L121 293L104 282.5L98.5 150L125 158.5Z"
+            fill="transparent" fill-opacity="0.9" />
+
+        </svg>
+      </div>
+
+
+      <!-- CARD COLUMN -->
+      <div class="col-md-6 text-center">
+
+        <div id="conventionCard" class="card mb-3 p-3">
+          <div class="row g-0">
+            <div class="col-md-4 rounded-3">
+
+              <img class="m-3 rounded-3 "
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/convention_center.jpg "
+                class="img-fluid rounded-start" alt="convention_center">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold">Convention Center</h5>
+                <p class="text-dark text">A best-in-class, state-of-the-art auditorium with advanced
+                  technology
+                  and a 3,000+
+                  seating capacity, designed for conferences, seminars, and grand performances that
+                  meet the highest global standards.</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="historyCard" class="card mb-3 p-3">
+          <div class="row g-0">
+            <div class="col-md-4  rounded-3">
+              <img class="m-3 rounded-3 "
+                src="https://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/history.jpg"
+                class="img-fluid rounded-start" alt="history">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="text-dark fw-bold">History Experience theater</h5>
+                <p class=" text-dark text">
+                  Showcasing India's rich past through immersive exhibits and storytelling, the History
+                  Centre brings Bharat's ancient knowledge, civilisational achievements, and historical
+                  milestones to life.</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="cultureCard" class="card mb-3 p-3">
+          <div class=" row g-0">
+            <div class="col-md-4  rounded-3">
+              <img class="m-3 rounded-3"
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/culture_center.jpg "
+                class="img-fluid rounded-start" alt="culture_center">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold">Cultural Center</h5>
+                <p class=" text-dark text">
+                  Celebrate India's rich art, history, and cultural diversity to instill pride and promote
+                  global recognition. Also a platform for artists and cultural expressions from around the
+                  world.</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="guestCard" class="card mb-3 p-3">
+          <div class="row g-0">
+            <div class="col-md-4  rounded-3">
+              <img class="m-3 rounded-3"
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/guest_room.jpg "
+                class="img-fluid rounded-start" alt="guest_room">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold">Guest Rooms</h5>
+                <p class=" text-dark text ">
+                  Over 250 luxurious guest rooms, thoughtfully designed to provide comfort, relaxation,
+                  and full immersion in the Centre's vibrant environment.</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="new1Card" class="card mb-3 p-3">
+          <div class="row g-0">
+            <div class="col-md-4 rounded-3">
+
+              <img class="m-3 rounded-3 "
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/incubation_innovation_center.jpg "
+                class="img-fluid rounded-start" alt="incubation_innovation_center">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold ">Innovation & Incubation Labs</h5>
+                <p class="text-dark text ">A collaborative hub for innovators and entrepreneurs to
+                  experiment,
+                  create,
+                  and scale ideas with cutting-edge technology.
+                </p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="new2Card" class="card mb-3 p-3">
+          <div class="row g-0">
+            <div class="col-md-4 rounded-3">
+
+              <img class="m-3 rounded-3 "
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/11/co-working.jpeg "
+                class="img-fluid rounded-start" alt="convention_center">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold">Co-Working Spaces
+                </h5>
+                <p class="text-dark text ">Modern, collaborative workspaces for professionals,
+                  innovators, and
+                  creators. Designed to encourage creativity, networking, and the sharing of ideas within
+                  a
+                  vibrant ecosystem.</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="scienceCard" class="card mb-3 p-3 " style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4 rounded-3">
+              <img class="m-3 rounded-3 "
+                src="http://bengaluruclimateactionclubs.in/param/wp-content/uploads/2025/10/science_center.jpg "
+                class="img-fluid rounded-start" alt="science center">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class=" text-dark fw-bold">Science Center</h5>
+                <p class=" text-w text">
+                  An interactive, immersive hands-on space where visitors of all ages explore the
+                  wonders of science and technology. A space designed to ignite curiosity and make
+                  people fall in love with Science</p>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>const areas = {
+      convention: "Convention Center",
+      history: "History Center",
+      culture: "Cultural Center",
+      guest: "Guest Rooms",
+      science: "Science Center",
+      new1: "Innovation & <br>Incubation Labs",
+      new2: "Co-Working Spaces",
+    };
+
+    const nameElement = document.getElementById("name");
+    const cards = document.querySelectorAll(".card");
+    const defaultId = "convention";
+
+    //  Utility function to activate an area
+    function activateArea(id) {
+      document
+        .querySelectorAll(".active-area")
+        .forEach((el) => el.classList.remove("active-area"));
+      cards.forEach((card) => card.classList.remove("active"));
+
+      const area = document.getElementById(id);
+      if (area) area.classList.add("active-area");
+
+      const card = document.getElementById(id + "Card");
+      if (card) card.classList.add("active");
+
+
+      nameElement.innerHTML = areas[id] || id;
+
+    }
+
+    activateArea(defaultId);
+
+
+    Object.keys(areas).forEach((id) => {
+      const area = document.getElementById(id);
+      if (!area) return;
+
+      area.addEventListener("click", () => activateArea(id));
+    });
+  </script>
+</body>
+
+</html>
